@@ -130,7 +130,7 @@ Managed large-scale customer datasets, conducted UAT, and produced technical doc
 
 ## 🎓 Education & Certifications
 
-**B.Eng. Electronics & Communications Engineering** — Cairo University *(2022 – 2026, GPA 3.3/4.0)*
+**B.Eng. Electronics & Communications Engineering** — Cairo University *(2021 – 2026, GPA 3.3/4.0)*
 
 | Certification | Provider | Period |
 |---|---|---|
